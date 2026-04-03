@@ -94,7 +94,6 @@ netflix-eda/
 ├── 📄 netflix_titles.csv         # Dataset (Netflix content library)
 ├── 📄 README.md                  # Project documentation (this file)
 ├── 📄 requirements.txt           # Python dependencies
-└── 📁 images/                    # (Optional) Exported charts/visualizations
 ```
 
 ---
